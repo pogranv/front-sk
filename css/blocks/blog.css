@@ -1,0 +1,32 @@
+.blog-page__main {
+  padding-bottom: 64px;
+}
+
+.blog-page {
+  background-color: var(--color-white);
+}
+
+.blog-page__hero {
+  position: relative;
+  padding-bottom: 48px;
+}
+
+.blog-page__title {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 56px;
+  margin-bottom: 32px;
+}
+
+.blog-page__more {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+@media (max-width: 767px) {
+  .blog-page__title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}
